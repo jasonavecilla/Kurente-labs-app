@@ -1,0 +1,11 @@
+{
+  "expo": {
+    "name": "Kurente Labs",
+    "slug": "kurente-labs",
+    "version": "1.0.0",
+    "scheme": "kurentelabs",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "plugins": ["expo-router"]
+  }
+}
